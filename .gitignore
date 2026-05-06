@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+.DS_Store
+
+# Do not commit private Trello exports or generated private reports.
+inputs/
+outputs/
+*.pdf
+*.json
